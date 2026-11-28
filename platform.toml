@@ -1,0 +1,18 @@
+[project]
+name = "docs-mkdocs-material"
+type = "docs"
+stack = "mkdocs"
+template = "material"
+ci = "github"
+language = "python"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/docs-mkdocs-material"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true

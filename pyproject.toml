@@ -1,0 +1,14 @@
+[tool.poetry]
+name = "docs-mkdocs-material"
+version = "0.0.0"
+package-mode = false
+description = ""
+authors = []
+
+[tool.poetry.dependencies]
+python = "^3.12"
+mkdocs-material = "^9.5"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
